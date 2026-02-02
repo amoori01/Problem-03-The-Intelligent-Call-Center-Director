@@ -248,5 +248,5 @@ This project demonstrates:
 
 ---
 
-**Author**: AI Assistant  
+**Author**: OMER JAFAR
 **Purpose**: Educational demonstration of data structures and algorithms in a real-world simulation context
